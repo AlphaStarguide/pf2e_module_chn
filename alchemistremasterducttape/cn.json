@@ -470,6 +470,21 @@
         "sf2eAnachronismMissingTitle": "需求模组PF2e Anachronism",
         "sf2eAnachronismReasonDisabled": "该模组未在本世界安装或未启用。",
         "sf2eAnachronismReasonNoPack": "该模组已启用，但无法找到其装备合集包。",
-        "sf2eAnachronismMissingBody": "这是一个SF2e游戏世界，其中炼金术士职业及其物品应来自PF2e Anachronism模组。\n\n{reason}\n\n若无该模组，<strong>PF2e Alchemist Remaster Duct Tape</strong>模组将无法正常运行。请先安装并启用PF2e Anachronism模组，然后重新加载世界。"
+        "sf2eAnachronismMissingBody": "这是一个SF2e游戏世界，其中炼金术士职业及其物品应来自PF2e Anachronism模组。\n\n{reason}\n\n若无该模组，<strong>PF2e Alchemist Remaster Duct Tape</strong>模组将无法正常运行。请先安装并启用PF2e Anachronism模组，然后重新加载世界。",
+        "settingSearchableQuickAlchemy": "搜索高速炼金列表",
+        "quickAlchemySearchPlaceholder": "以名称或特征搜索…",
+        "quickAlchemyNoMatches": "未找到符合的配方",
+        "healthcheckSystemTitle": "系统",
+        "healthcheckSystem": "游戏系统：{id}（v{version}）",
+        "healthcheckContentTitle": "炼金资源",
+        "healthcheckIndexTitle": "配方索引",
+        "healthcheckActorsTitle": "炼金术士角色",
+        "healthcheckActor": "{name}：{kind}，职业DC {dc}，{vials}瓶万用制剂",
+        "healthcheckActorClass": "炼金术士",
+        "healthcheckActorArchetype": "炼金术士变体",
+        "healthcheckSettingPowerful": "强效炼金术：{state}",
+        "healthcheckCopyMd": "将Markdown文本复制到剪贴板",
+        "healthcheckCopyText": "将文本复制到剪贴板",
+        "healthcheckCopyFailed": "无法复制内容到剪贴板。"
     }
 }
