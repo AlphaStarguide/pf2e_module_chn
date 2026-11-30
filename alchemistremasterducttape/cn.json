@@ -485,6 +485,12 @@
         "healthcheckSettingPowerful": "强效炼金术：{state}",
         "healthcheckCopyMd": "将Markdown文本复制到剪贴板",
         "healthcheckCopyText": "将文本复制到剪贴板",
-        "healthcheckCopyFailed": "无法复制内容到剪贴板。"
+        "healthcheckCopyFailed": "无法复制内容到剪贴板。",
+        "healthcheckButton": "运行健康检查",
+        "healthcheckTitle": "Alchemist Duct Tape健康检查",
+        "healthcheckAnachronismMissing": "未安装PF2e Anachronism模组。该模组在寻星者2e中提供了炼金术士职业及其资源。",
+        "healthcheckAnachronismDisabled": "已安装PF2e Anachronism模组，但未在本游戏世界启用。",
+        "healthcheckActorImprobable": "不思议灵药",
+        "healthcheckSettingWarningSuppressed": "本游戏世界已关闭PF2e Anachronism模组的警告。"
     }
 }
