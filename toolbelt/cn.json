@@ -1308,6 +1308,21 @@
                     "actor": {
                         "label": "来源角色"
                     }
+                },
+                "affects": {
+                    "alliance": {
+                        "choices": {
+                            "all": "所有人",
+                            "party": "队伍盟友",
+                            "opposition": "敌方角色",
+                            "allies": "盟友角色"
+                        }
+                    }
+                }
+            },
+            "effect": {
+                "uuid": {
+                    "label": "效果UUID"
                 }
             }
         }
